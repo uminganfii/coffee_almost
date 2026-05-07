@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bean Catcher – Blackbrew Coffee</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">BLACKBREW</div>
+
+  <nav class="nav-links">
+    <a href="index.html">Welcome</a>
+    <a href="game.html">Game</a>
+    <a href="menu.html">Menu</a>
+    <a href="report.html">Our Story</a>
+  </nav>
+</header>
+
+  <div class="container game-container">
+    <h2>Bean Catcher</h2>
+    <p>Use ← → arrows to catch falling coffee beans.</p>
+    <div class="score">
+      Score: <span id="score">0</span> | Missed: <span id="missed">0</span>
+    </div>
+    <div id="game">
+      <div id="cup"></div>
+    </div>
+    <button id="start">Start Game</button>
+    <button id="reset">Reset</button>
+    <script src="js/game.js"></script>
+  </div>
+</body>
+</html>
